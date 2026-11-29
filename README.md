@@ -125,7 +125,7 @@ Use temperature 0 for deterministic generation when using a serving interface th
 | Option | Hardware | Tested version |
 |---|---|---|
 | Unsloth | NVIDIA GPU; training used an RTX 5090 with 32 GB VRAM | Unsloth version: dev |
-| Python inference | Compatible NVIDIA GPU recommended | Python version: 3.12 and PyTorch version: |
+| Python inference | Compatible NVIDIA GPU recommended | Python version: 3.12 and PyTorch |
 
 
 ## Dataset
