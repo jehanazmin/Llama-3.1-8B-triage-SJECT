@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+streamlit
+transformers
+datasets
+huggingface_hub
+openpyxl
+unsloth
+peft
